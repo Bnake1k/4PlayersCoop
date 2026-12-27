@@ -4,7 +4,7 @@ For installation, use the compiled Windows ZIP from [GitHub Releases](https://gi
 
 ## Choose the source
 
-- **Historical LARP releases.** For `v1.1.0` (LarpCity 1.2.4) or `v1.0.0`, use their respective [GitHub Releases](https://github.com/vyksav/4PlayersCoop/releases) and Corresponding Source archives.
+- **Historical LARP releases.** For `v1.1.0` (LarpCity 1.2.4), use its [GitHub Release](https://github.com/vyksav/4PlayersCoop/releases/tag/v1.1.0) and Corresponding Source archive. For the initial `v1.0.0` release, no Corresponding Source archive exists; only the reconstructed patch in `patches/larp-v1.0.0-reconstructed.patch` is available, and exact correspondence to the original `v1.0.0` `larp-coop.exe` remains unverified.
 - **Current checkout.** Start with the validation workflow below. It prepares pinned dependencies, applies and reverse-checks all patches, compiles the host/core/plugin, runs Rust and CTest suites, and creates a local validation pair.
 - **Matching v2.1.0 Corresponding Source ZIP.** Follow the [offline rebuild](#rebuild-the-corresponding-source-without-network-access). This archive already includes prepared sources and vendored Rust dependencies.
 
